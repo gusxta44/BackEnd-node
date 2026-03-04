@@ -25,8 +25,8 @@ async function fazerReserva(idPedido:number, quarto:any) {
         const [result] = await pool.query<ResultSetHeader>(sql, [
             idPedido,
             quarto.id,
-            quarto.inicio,
-            quarto.fim,
+            quarto.data_inicio,
+            quarto.data_fim,
         ]);
         // apenas retorna o ID do novo pedido
         return result.insertId;

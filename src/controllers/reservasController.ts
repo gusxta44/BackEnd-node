@@ -47,7 +47,6 @@ async function criarPedido(req:Request, res:Response, next:NextFunction) {
 
 }
 
-
 export default{
     criarPedido
 }

@@ -22,12 +22,12 @@ test("POST / login = 200", async () => {
             "Authorization": "Bearer "+token
         },
         body: JSON.stringify({
-            pagamento: "pix",
+            pagamento: "debido",
             quartos: [
                 {
                     id: 9,
-                    fim: "2026/02/25",
-                    inicio: "2026/02/20",
+                    data_fim: "2026/02/25",
+                    data_inicio: "2026/02/23",
                 }
 
             ]

@@ -2,8 +2,8 @@ export type Reserva = {
     pedido_id: number;
     quarto_id: number;
     adicional_id: number;
-    fim: string;
-    inicio: string;
+    data_fim: string;
+    data_inicio: string;
 }
 
 export type pedido =  {
